@@ -1,25 +1,25 @@
 ## Hi, I'm Yusuf 👋
 
-**Platform / DevOps Engineer** · Kubernetes · Multi-cloud · Observability · Java · Fintech
+**Platform / DevOps Engineer** · Kubernetes · Multi-cloud · Observability · Fintech & Telecom
 
-9+ years building and running software, from Java development to platform engineering for financial systems.
-I build platforms where correctness and uptime are not optional: Kubernetes on several clouds, GitOps delivery, and
-monitoring that catches problems before users do.
+9+ years in software, from Java development to platform engineering for financial systems. Previously at Huawei,
+Mercedes-Benz and adesso. I build platforms where correctness and uptime are not optional: Kubernetes on several
+clouds, GitOps delivery, and monitoring that catches problems before users do.
+
+<a href="https://www.linkedin.com/in/yusuf-altun-16209091/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square" alt="Connect on LinkedIn" /></a>
 
 ### Now
 
-- 🏦 **Platform engineering at Paribu:** multi-cloud Kubernetes (AWS, Huawei Cloud, Azure) for trading platforms, GitOps with Argo CD, infrastructure as code, observability and incident response
+- 🏦 **Platform engineering in fintech:** multi-cloud Kubernetes (AWS, Huawei Cloud, Azure) for trading platforms built on Go microservices, GitOps with Argo CD, infrastructure as code, observability and incident response
 - 🤖 **Side projects:** Claude Code skills and AI agents for DevOps / SRE work
 - 🎮 **For fun:** small, original browser games
 
-### Experience
+### Highlights
 
-| Company | Role | Highlights |
-|---|---|---|
-| **Paribu** | Platform / DevOps Engineer | Multi-cloud Kubernetes, Argo CD GitOps, Terraform, VictoriaMetrics + Grafana + OpenTelemetry, Istio, Vault |
-| **adesso** | Senior DevOps Engineer | HA Kubernetes on AWS, Kafka + PostgreSQL data platform (25 TB+), Snowflake, Azure RBAC / Entra ID SSO |
-| **Mercedes-Benz** | DevOps Engineer | HA clusters for Java / Angular apps, Azure-hosted AI chatbot, Jenkins shared library, SonarQube, BlackDuck |
-| **Huawei** | Software Developer | Java APIs, ML-based analytics, Unity game plugins (HMS), international customer projects |
+- Ran production HA Kubernetes on AWS, Azure and Huawei Cloud for finance, automotive and data platforms
+- Built a Kafka + PostgreSQL data platform and tuned PostgreSQL databases beyond 25 TB
+- Built CI/CD with a reusable Jenkins shared library, GitHub Actions and GitOps delivery with Argo CD
+- Started as a Java developer: telecom analytics APIs and Unity game plugins
 
 ### Tech
 
